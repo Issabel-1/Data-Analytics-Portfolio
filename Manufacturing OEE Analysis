@@ -1,0 +1,118 @@
+
+# Manufacturing OEE Analysis
+
+## Project Overview
+
+This project analyzes Overall Equipment Effectiveness (OEE) to identify production losses, bottlenecks, and improvement opportunities in a manufacturing environment.
+
+The analysis focuses on the three key OEE components:
+
+- Availability
+- Performance
+- Quality
+
+By evaluating these metrics, the project provides data-driven insights to improve productivity, optimize capacity utilization, and reduce downtime.
+
+---
+
+## Business Problem
+
+Manufacturing operations often experience productivity losses due to equipment downtime, reduced operating speeds, and quality defects. Understanding the impact of these losses is critical for improving plant performance and maximizing production output.
+
+---
+
+## Objectives
+
+- Calculate OEE by production line.
+- Identify the main causes of downtime.
+- Analyze performance losses and speed reductions.
+- Evaluate quality-related scrap and rework.
+- Detect bottlenecks affecting production capacity.
+- Provide recommendations to improve operational efficiency.
+
+---
+
+## Dataset
+
+The dataset includes:
+
+- Production volumes
+- Planned production time
+- Downtime records
+- Scrap quantities
+- Good parts produced
+- Cycle times
+- Machine utilization data
+
+---
+
+## Tools & Technologies
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Excel
+- Power BI
+
+---
+
+## Analysis Performed
+
+### Data Cleaning
+
+- Missing value treatment
+- Data validation
+- Standardization of production records
+
+### OEE Calculation
+
+OEE was calculated as:
+
+OEE = Availability × Performance × Quality
+
+### Downtime Analysis
+
+- Pareto analysis of downtime causes
+- Unplanned stoppages evaluation
+- Impact assessment on production capacity
+
+### Performance Analysis
+
+- Actual vs. target cycle time comparison
+- Productivity trend analysis
+
+### Quality Analysis
+
+- Scrap rate evaluation
+- Defect contribution by product family
+
+---
+
+## Key Findings
+
+- Downtime represented the largest source of efficiency loss.
+- A small number of failure categories generated most production interruptions.
+- Certain production lines consistently operated below target performance rates.
+- Quality losses had a significant impact on overall equipment effectiveness.
+
+---
+
+## Recommendations
+
+- Prioritize corrective actions for top downtime contributors.
+- Improve preventive maintenance scheduling.
+- Standardize operating procedures.
+- Monitor OEE through real-time dashboards.
+- Implement continuous improvement initiatives focused on bottleneck operations.
+
+---
+
+## Business Impact
+
+The project demonstrates how manufacturing data can be transformed into actionable insights that support decision-making, improve productivity, and increase equipment utilization.
+
+---
+
+## Dashboard Preview

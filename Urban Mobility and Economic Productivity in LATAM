@@ -1,0 +1,29 @@
+
+# Urban Mobility and Economic Productivity in LATAM
+
+## Project Overview
+
+This project analyzes the relationship between urban mobility and economic productivity across major LATAM cities.
+
+## Business Question
+
+How does commuting time impact economic productivity?
+
+## Tools Used
+
+- Python
+- Pandas
+- Matplotlib
+- Power BI
+
+## Key Findings
+
+- Cities with shorter commute times showed higher productivity indicators.
+- Public transportation availability positively correlated with economic output.
+
+## Repository Structure
+
+- data
+- notebooks
+- reports
+- imagens
